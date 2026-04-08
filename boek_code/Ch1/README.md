@@ -10,3 +10,5 @@ a starter program for writing JavaScript games
 <div id="ball">@</div>
 <script src="gamelet.js"></script>
 ```
+
+# JavaScript All-in-one For Dummies
