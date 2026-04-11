@@ -1,0 +1,19 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-size: 1em;
+}
+
+body { 
+    background-color: rgb(1, 25, 32);
+    color: whitesmoke;
+}
+
+#ball {
+    position: relative;
+    background-color: red;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
