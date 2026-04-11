@@ -23,9 +23,8 @@ console.log(thankYou.substring(thankYou.indexOf('JavaScript'),thankYou.indexOf('
 
 /* 
 NUMBER METHODS
-parseInt --> turns a value into an integer (dicarding all behind becimalpoint)
-parseFloat --> turns value (e.g. string) into float.
-bigInt --> place n behind number.
+parseInt --> converts a numer into an integer (discards everything behind decimal)
+parseFloat --> makes a number a float with x decimals
 */
 
 const maxSafeInteger =  2 ** 53 - 1;
@@ -35,13 +34,4 @@ const safeIntegerRange = `The safe integer range in JavaScript is between ${minS
 For any number above or under this number you should use bigInt.`;
 
 console.log(safeIntegerRange);
-
-// parseFloat usecase
-let tip = "8.50";
-let total = 40;
-let tax = 0;
-
-let orderSum = tip + total + tax;
-let orderSumCorrect  = parseInt(tip) + total + tax;
-console.log(orderSum, orderSumCorrect);
 
